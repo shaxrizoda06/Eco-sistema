@@ -100,12 +100,12 @@ section {
         padding: 12px 24px;
         background-color: #FFCC33;
         font-size: 16px;
-        margin: 40px 150px 0 0;
+        margin: 40px 0 0 0;
         height: 40px;
     }
 }
 .second-container {
-    padding: 0 150px;
+    padding: 0;
     h1 {
         @include font;
         font-size: 40px;
@@ -115,12 +115,12 @@ section {
         @include font;
         font-size: 18px;
         color: #6e6d6d;
-        margin-top: -15px;
+        margin-top: 0px;
         line-height: 22px;
     }
 }
 .second-header__wrapper {
-    padding: 5px 150px;
+    padding: 5px 0 20px;
     display: flex;
     flex-wrap: nowrap;
     gap: 2px;

@@ -112,12 +112,12 @@ section {
   padding: 12px 24px;
   background-color: #FFCC33;
   font-size: 16px;
-  margin: 40px 150px 0 0;
+  margin: 40px 0 0 0;
   height: 40px;
 }
 
 .second-container {
-  padding: 0 150px;
+  padding: 0;
 }
 .second-container h1 {
   font-size: 16px;
@@ -132,12 +132,12 @@ section {
   vertical-align: middle;
   font-size: 18px;
   color: #6e6d6d;
-  margin-top: -15px;
+  margin-top: 0px;
   line-height: 22px;
 }
 
 .second-header__wrapper {
-  padding: 5px 150px;
+  padding: 5px 0 20px;
   display: flex;
   flex-wrap: nowrap;
   gap: 2px;
@@ -156,9 +156,38 @@ section {
   padding-right: 5px;
 }
 
+.profil {
+  margin: 15px 150px 30px;
+  display: flex;
+  gap: 100px;
+}
+.profil .profil-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+}
+.profil .profil-wrapper button {
+  text-align: left;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  background-color: #F6F6F6;
+  margin: 3px 0;
+  font-size: 15px;
+}
+.profil .main-table {
+  font-size: 16px;
+}
+.profil .main-table td:nth-child(1) {
+  padding: 5px 0;
+  opacity: 0.6;
+}
+.profil .main-table :nth-child(2) {
+  padding-left: 50px;
+}
+
 .main {
-  margin-top: 20px;
-  padding: 70px 150px;
+  padding: 0 150px;
   background-color: #F6F6F6;
 }
 
@@ -368,24 +397,26 @@ footer h1 {
   .header-wrapper div a {
     padding: 18px;
   }
-  section {
-    padding-top: 105px;
-  }
   .second-header {
     padding: 0 100px 20px;
   }
   .second-container {
-    padding: 0 50px 0 100px;
+    padding: 0;
   }
   .second-header__wrapper {
-    padding: 5px 100px;
+    padding: 5px 0 20px;
   }
   .second-header__wrapper button {
     padding: 5px 10px;
     margin-right: 5px;
   }
+  .profil {
+    margin: 15px 100px 30px;
+    display: flex;
+    gap: 30px;
+  }
   .main {
-    padding: 70px 100px;
+    padding: 0 100px;
   }
   footer {
     background-color: #fff;
@@ -415,7 +446,7 @@ footer h1 {
 }
 @media (max-width: 1150px) {
   .second-header__wrapper {
-    display: none;
+    flex-wrap: wrap;
   }
   .footer-container {
     flex-wrap: wrap;
@@ -433,12 +464,11 @@ footer h1 {
   }
 }
 @media (max-width: 1000px) {
-  .container {
-    margin: 0;
-    padding: 0 100px;
-  }
   .second-container {
     padding: 0;
+  }
+  .notification, .kurexin {
+    display: none;
   }
 }
 @media (max-width: 800px) {
@@ -455,17 +485,17 @@ footer h1 {
   .header-title ul {
     gap: 15px;
   }
-  section {
-    padding-top: 105px;
+  .profil {
+    margin: 15px 50px 30px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
   }
   .second-header {
     padding: 0 50px 20px;
   }
-  .container {
-    padding: 0 50px;
-  }
   .main {
-    padding: 70px 50px;
+    padding: 0 50px;
   }
   .main-wrapper {
     flex-wrap: wrap;
@@ -506,8 +536,9 @@ footer h1 {
   .header-title {
     display: none;
   }
-  section {
-    padding-top: 105px;
+  .profil {
+    margin: 15px 30px 30px;
+    justify-content: space-between;
   }
   .second-header {
     padding: 0 30px 20px;
@@ -531,14 +562,15 @@ footer h1 {
     font-weight: 500;
     vertical-align: middle;
   }
-  .container {
-    padding: 0 30px;
+  .second-header__wrapper {
+    display: none;
   }
   .container button {
     font-size: 14px;
+    margin: 0 0 20px;
   }
   .main {
-    padding: 70px 30px;
+    padding: 0 30px;
   }
   .main-wrapper {
     display: flex;
@@ -591,11 +623,6 @@ footer h1 {
   }
   .footer-bottom__images {
     flex-wrap: wrap;
-  }
-}
-@media (max-width: 422px) {
-  .container button {
-    margin: 0;
   }
 }
 

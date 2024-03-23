@@ -13,24 +13,26 @@
             padding: 18px;
         }
     }
-    section {
-        padding-top: 105px;
-    }
     .second-header {
         padding: 0 100px 20px;
     }
     .second-container {
-        padding: 0 50px 0 100px;
+        padding: 0;
     }
     .second-header__wrapper {
-        padding: 5px 100px;
+        padding: 5px 0 20px;
         button {
             padding: 5px 10px;
             margin-right: 5px;
         }
     }
+    .profil {
+        margin: 15px 100px 30px;
+        display: flex;
+        gap: 30px;
+    }
     .main {
-        padding: 70px 100px;
+        padding: 0 100px;
     }
     footer{
         background-color: #fff;
@@ -58,7 +60,7 @@
 }
 @media (max-width: 1150px) {
     .second-header__wrapper {
-        display: none;
+        flex-wrap: wrap;
     }
     .footer-container {
         flex-wrap: wrap;
@@ -76,12 +78,11 @@
     }
 }
 @media (max-width: 1000px) {
-    .container {
-        margin: 0;
-        padding: 0 100px;
-    }
     .second-container {
         padding: 0;
+    }
+    .notification, .kurexin {
+        display: none;
     }
 }
 @media (max-width:800px) {
@@ -98,17 +99,17 @@
     .header-title ul {
         gap: 15px;
     }
-    section {
-        padding-top: 105px;
+    .profil {
+        margin: 15px 50px 30px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 30px;
     }
     .second-header {
         padding: 0 50px 20px;
     }
-    .container {
-        padding: 0 50px;
-    }
     .main {
-        padding: 70px 50px;
+        padding: 0 50px;
     }
     .main-wrapper {
         flex-wrap: wrap;
@@ -156,8 +157,9 @@
     .header-title {
         display: none;
     }
-    section {
-        padding-top: 105px;
+    .profil {
+        margin: 15px 30px 30px;
+        justify-content: space-between;
     }
     .second-header {
         padding: 0 30px 20px;
@@ -177,14 +179,17 @@
             @include font;
         }
     }
+    .second-header__wrapper {
+        display: none;
+    }
     .container {
-        padding: 0 30px;
         button {
             font-size: 14px;
+            margin: 0 0 20px;
         }
     }
     .main {
-        padding: 70px 30px;
+        padding: 0 30px;
     }
     .main-wrapper {
         display: flex;
@@ -242,11 +247,4 @@
         .footer-bottom__images {
             flex-wrap: wrap;
         }
-}
-@media (max-width: 422px) {
-    .container {
-        button {
-            margin: 0;
-        }
-    }
 }
