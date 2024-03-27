@@ -52,10 +52,10 @@
                             </a>
                         </li>
                         <li class="kurexin">
-                            <a href="">Курехин В.</a>
+                            <a href="" id="userName"></a>
                         </li>
                         <li>
-                            <a href=""><img src="../images/Kurexin.png" alt="" style="margin-top: -15px;"></a>
+                            <a href=""><img src="../images/profile photo.png" alt="" style="margin-top: -15px; width: 56px; height: 56px;"></a>
                         </li>
                     </ul>
                 </div>
@@ -75,12 +75,16 @@
             <form action="">
                 <label for="date">Дата и время записи</label> <br>
                 <input type="date" name="date" placeholder="Выберете дату и время"><br>
-                <label for="name">ФИО</label> <br>
-                <input type="name" name="name" placeholder="Власов Евгений Васильевич"><br>
-                <label for="tel">Номер телефона</label> <br>
-                <input type="tel" name="tel" placeholder="+7 909 123 45 56"><br>
+                <label for="name">ИМЯ</label> <br>
+                <input type="name" name="name" id="name" placeholder="Власов Евгений Васильевич"><br>
+                <label for="email">Почта:</label><br>
+                <input type="email" name="email" id="email" placeholder="email"><br>
+                <label for="age">Возрасть</label><br>
+                <input type="age" name="age" id="age" placeholder="age">
+                <label for="tel" id="tel">Номер телефона</label> <br>
+                <input type="tel" name="tel" id="telefon" placeholder="+7 909 123 45 56"><br>
                 <label for="address">Адрес</label> <br>
-                <input type="text" name="tel" placeholder="Впишите адрес"><br>
+                <input type="text" name="tel" id="address" placeholder="Впишите адрес"><br>
                 <label for="status">Социальный статус</label><br>
                 <select name="status">
                     <option value="">Военнослужащий</option>
@@ -98,10 +102,12 @@
                 <label for="title">Tema</label><br>
                 <input type="text" placeholder="Введите тему для личного приема"><br>
                 <label for="comment">Комментарий</label><br>
-                <textarea name="comment" cols="40" rows="3" placeholder="Опишите подробности своего визита"></textarea> <br>
+                <textarea name="comment" cols="40" rows="3" id="comment" placeholder="Опишите подробности своего визита"></textarea> <br>
                 <input type="file" placeholder="Прикрепить файл">
             </form>
-            <button>Записаться на прием</button>
+            <a href="../splash screen/index.html">
+                <button>Записаться на прием</button>
+            </a>
         </div>
     </section>
     <footer>
@@ -182,5 +188,6 @@
             </div>
     </div>
     </footer>
+    <script src="index.js"></script>
 </body>
 </html>
