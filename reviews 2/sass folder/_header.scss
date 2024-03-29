@@ -57,6 +57,10 @@ header {
                 color: rgba(27, 20, 0, 1);
                 @include font;
             }
+            #header-select {
+                border: none;
+                padding: 1px 10px;
+              }
             button {
                 padding: 8px 16px 8px 16px;
                 border-radius: 8px;

@@ -17,6 +17,7 @@ header {
   background-color: rgb(255, 255, 255);
   box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.03);
   position: fixed;
+  z-index: 10;
 }
 
 .header-container {
@@ -64,6 +65,10 @@ header {
   font-size: 16px;
   font-weight: 500;
   vertical-align: middle;
+}
+.header-title ul li #header-select {
+  border: none;
+  padding: 1px 10px;
 }
 .header-title ul li button {
   padding: 8px 16px 8px 16px;
@@ -203,6 +208,10 @@ section {
 }
 .main-wrapper p {
   color: #000;
+}
+.main-wrapper h4 {
+  opacity: 0.6;
+  text-transform: uppercase;
   font-weight: 550;
 }
 
