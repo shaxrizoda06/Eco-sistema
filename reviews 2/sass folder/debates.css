@@ -183,7 +183,7 @@ section {
 
 .main-wrapper {
   display: flex;
-  gap: 50px;
+  gap: 20px;
 }
 .main-wrapper .main-title {
   background-color: #fff;
