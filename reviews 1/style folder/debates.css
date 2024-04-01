@@ -18,6 +18,7 @@ header {
   background-color: rgb(255, 255, 255);
   box-shadow: 0px 8px 10px 0px rgba(0, 0, 0, 0.03);
   position: fixed;
+  z-index: 10;
 }
 
 .header-container {
@@ -389,6 +390,11 @@ footer h1 {
     width: auto;
   }
 }
+@media (max-width: 1000px) {
+  .main-wrapper {
+    flex-wrap: wrap;
+  }
+}
 @media (max-width: 800px) {
   header {
     margin: 0;
@@ -414,9 +420,6 @@ footer h1 {
   }
   .main {
     padding: 70px 50px;
-  }
-  .main-wrapper {
-    flex-wrap: wrap;
   }
   footer {
     background-color: #fff;
