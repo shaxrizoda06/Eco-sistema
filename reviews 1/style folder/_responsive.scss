@@ -72,11 +72,6 @@
         }
     }
 }
-@media (max-width: 1000px) {
-    .main-wrapper {
-        flex-wrap: wrap;
-    }
-}
 @media (max-width:800px) {
     header {
         margin: 0;
@@ -102,6 +97,9 @@
     }
     .main {
         padding: 70px 50px;
+    }
+    .main-wrapper {
+        flex-wrap: wrap;
     }
     footer{
         background-color: #fff;

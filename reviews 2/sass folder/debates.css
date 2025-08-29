@@ -183,7 +183,7 @@ section {
 
 .main-wrapper {
   display: flex;
-  gap: 20px;
+  gap: 50px;
 }
 .main-wrapper .main-title {
   background-color: #fff;
@@ -460,9 +460,6 @@ footer h1 {
   .main-wrapper {
     flex-wrap: wrap;
   }
-  .second-header {
-    flex-direction: column;
-  }
 }
 @media (max-width: 800px) {
   header {
@@ -532,6 +529,7 @@ footer h1 {
   .second-header {
     padding: 0 30px 20px;
     gap: 10px;
+    flex-direction: column;
   }
   .second-header a {
     font-size: 14px;
